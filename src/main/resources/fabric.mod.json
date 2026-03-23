@@ -12,10 +12,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.bedrock_hand.BedrockHand"
+          "com.bedrock_hand.BedrockHandMod"
 		],
         "client": [
-            "com.bedrock_hand.BedrockHandClient"
+          "com.bedrock_hand.BedrockHandModClient"
         ]
 	},
 	"mixins": [
